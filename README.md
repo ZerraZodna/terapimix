@@ -1,4 +1,4 @@
-# Live Terapimix – Webprosjekt
+# Lives Terapimix – Webprosjekt
 
 ## Oversikt
 - Statisk webside for Live Sørlie / Terapimix
